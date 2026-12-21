@@ -1,0 +1,12 @@
+{
+  "name": "rxjs-behavior-categories",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Thirteen teaching categories for RxJS 7.8.2, with virtual-time examples and an operator inventory check.",
+  "scripts": {
+    "test": "node --test"
+  },
+  "devDependencies": {
+    "rxjs": "7.8.2"
+  }
+}
